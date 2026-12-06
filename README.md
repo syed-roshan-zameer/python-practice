@@ -12,6 +12,7 @@ A collection of Python programs created while learning Python fundamentals and p
 
 📂 Repository Structure
 
+```
 python-practice/
 │
 ├── basics/
@@ -30,6 +31,7 @@ python-practice/
     ├── reverse_list.py
     ├── count_even_odd.py
     └── sum_elements.py
+```
 
 🎯 Goal
 
